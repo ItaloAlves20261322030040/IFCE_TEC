@@ -1,0 +1,41 @@
+USE LOJA_FILMES_NORMALIZACAO_ATV02;
+CREATE TABLE PLANO(
+Codigo_Plano VARCHAR (10) NOT NULL,
+Nome_Plano VARCHAR (50) NOT NULL,
+Preco_Plano DECIMAL (10,2) NOT NULL,
+PRIMARY KEY (Codigo_Plano)
+);
+CREATE TABLE USUARIO (
+    ID_Usuario INT AUTO_INCREMENT NOT NULL,
+    Nome_Usuario VARCHAR(100) NOT NULL,
+    Email_Usuario VARCHAR(100) NOT NULL,
+    Codigo_Plano VARCHAR(10) NOT NULL,
+    PRIMARY KEY (ID_Usuario),
+    FOREIGN KEY (Codigo_Plano) REFERENCES PLANO (Codigo_Plano)
+);
+CREATE TABLE FILME (
+    Codigo_Filme VARCHAR(10) NOT NULL,
+    Titulo_Filme VARCHAR(100) NOT NULL,
+    PRIMARY KEY (Codigo_Filme)
+);
+CREATE TABLE GENERO (
+    ID_Genero INT AUTO_INCREMENT NOT NULL,
+    Nome_Genero VARCHAR(50) NOT NULL,
+    PRIMARY KEY (ID_Genero)
+);
+CREATE TABLE FILME_GENERO (
+    Codigo_Filme VARCHAR(10) NOT NULL,
+    ID_Genero INT NOT NULL,
+    PRIMARY KEY (Codigo_Filme, ID_Genero),
+    FOREIGN KEY (Codigo_Filme) REFERENCES FILME (Codigo_Filme),
+    FOREIGN KEY (ID_Genero) REFERENCES GENERO (ID_Genero)
+);
+CREATE TABLE AVALIACAO (
+    ID_Usuario INT NOT NULL,
+    Codigo_Filme VARCHAR(10) NOT NULL,
+    Nota INT NOT NULL,
+    Data_Avaliacao DATE NOT NULL,
+    PRIMARY KEY (ID_Usuario, Codigo_Filme),
+    FOREIGN KEY (ID_Usuario) REFERENCES USUARIO (ID_Usuario),
+    FOREIGN KEY (Codigo_Filme) REFERENCES FILME (Codigo_Filme)
+);

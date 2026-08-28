@@ -1,0 +1,552 @@
+/* ==========================================================================
+   1. VARIÁVEIS GLOBAIS (:ROOT) - Paleta Gourmet Refinada
+   ========================================================================== */
+   :root {
+    /* Cores Hamburgueria Premium */
+    --primary-color: #231916;       /* Marrom-café profundo (substitui o antigo marrom/grafite) */
+    --accent-color: #e6941a;        /* O seu Laranja Cheddar vibrante para destaques */
+    --bg-color: #fdfbf7;            /* Fundo off-white caloroso (estilo papel manteiga) */
+    --card-bg-color: #ffffff;       /* Fundo dos cards (branco puro para contraste) */
+    --text-color: #3d2822;          /* Texto principal em marrom escuro (muito mais apetitoso) */
+    --text-muted-color: #7a6660;    /* Texto secundário suave em tom terra */
+    --light-color: #f7ede2;         /* Tom creme claro para fundos de tags e contrastes */
+    --border-color: #ebdcd0;        /* Divisórias suaves */
+    --dark-section-bg: #17100e;     /* Fundo extra escuro para seções como os combos */
+  
+    /* Fontes */
+    --heading-font: 'Montserrat', 'Arial Black', sans-serif;
+    --body-font: 'Roboto', sans-serif;
+  
+    /* Layout */
+    --border-radius: 12px;
+  }
+  
+  /* ==========================================================================
+     2. CSS RESET & COMPORTAMENTO GLOBAL
+     ========================================================================== */
+  *,
+  *::before,
+  *::after {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
+  
+  html {
+    scroll-behavior: smooth;
+    font-size: 16px;
+  }
+  
+  body {
+    font-family: var(--body-font);
+    background-color: var(--bg-color);
+    color: var(--text-color);
+    line-height: 1.5;
+    padding-top: 130px; /* Compensação do header fixo no Mobile */
+  }
+  
+  /* ==========================================================================
+     3. LAYOUT E ESTRUTURA GERAL
+     ========================================================================== */
+  .container {
+    max-width: 900px;
+    margin: 0 auto;
+    padding-left: 20px;
+    padding-right: 20px;
+  }
+  
+  .secao-escura {
+    background-color: var(--dark-section-bg);
+    color: var(--light-color);
+    padding: 40px 0;
+  }
+  
+  .secao-escura h2 {
+    font-family: var(--heading-font);
+    color: #ffffff;
+    text-align: center;
+    margin-bottom: 20px;
+  }
+  
+  section h2 {
+    font-family: var(--heading-font);
+    color: var(--primary-color);
+    text-align: center;
+    margin-bottom: 25px;
+    font-size: 1.8rem;
+  }
+  
+  /* ==========================================================================
+     4. TAREFA 3 — HEADER (ESTILO FIXO E MOBILE FIRST)
+     ========================================================================== */
+  header {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    background-color: var(--primary-color);
+    z-index: 1000;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.15);
+  }
+  
+  header .container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 12px;
+    padding-top: 15px;
+    padding-bottom: 15px;
+  }
+  
+  header .logo {
+    font-family: var(--heading-font);
+    font-size: 1.5rem;
+    font-weight: bold;
+    color: var(--accent-color); /* Logo destacada em laranja */
+    text-decoration: none;
+  }
+  
+  header nav {
+    display: flex;
+    gap: 10px;
+  }
+  
+  header nav a {
+    color: var(--light-color);
+    text-decoration: none;
+    font-weight: 500;
+    padding: 8px 16px;
+    border-radius: var(--border-radius);
+    transition: background-color 0.3s ease, color 0.3s ease;
+  }
+  
+  header nav a:hover {
+    background-color: var(--accent-color);
+    color: var(--primary-color); /* Texto escuro no fundo laranja melhora leitura */
+    font-weight: 600;
+  }
+  
+  /* ==========================================================================
+     5. TAREFA 4 — HERO SECTION & BOTÕES (MOBILE FIRST)
+     ========================================================================== */
+  .hero {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 40px 0;
+  }
+  
+  .hero h1 {
+    font-family: var(--heading-font);
+    font-size: 2.2rem;
+    color: var(--primary-color);
+    margin-bottom: 15px;
+    line-height: 1.2;
+  }
+  
+  .hero p {
+    font-size: 1.1rem;
+    color: var(--text-muted-color);
+    margin-bottom: 30px;
+    max-width: 500px;
+  }
+  
+  .hero-botoes {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    width: 100%;
+    max-width: 300px;
+  }
+  
+  .botao,
+  .botao-outline {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 14px 28px;
+    font-family: var(--body-font);
+    font-weight: 600;
+    font-size: 1rem;
+    text-decoration: none;
+    border-radius: var(--border-radius);
+    transition: all 0.3s ease;
+    cursor: pointer;
+    text-align: center;
+  }
+  
+  .botao {
+    background-color: var(--accent-color);
+    color: var(--primary-color);
+    border: 2px solid var(--accent-color);
+  }
+  
+  .botao:hover {
+    background-color: #c77e12;
+    border-color: #c77e12;
+  }
+  
+  .botao-outline {
+    background-color: transparent;
+    color: var(--primary-color);
+    border: 2px solid var(--primary-color);
+  }
+  
+  .botao-outline:hover {
+    background-color: var(--primary-color);
+    color: #ffffff;
+  }
+  
+  /* ==========================================================================
+     6. TAREFA 5 — CARDÁPIO / ITENS (MOBILE FIRST)
+     ========================================================================== */
+  .itens {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    padding: 20px 0;
+  }
+  
+  .item {
+    display: flex;
+    flex-direction: column;
+    background-color: var(--card-bg-color);
+    border: 1px solid var(--border-color);
+    border-radius: var(--border-radius);
+    padding: 20px;
+    box-shadow: 0 2px 4px rgba(35, 25, 22, 0.02);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+  }
+  
+  .item:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 8px 16px rgba(35, 25, 22, 0.06);
+  }
+  
+  .item.destaque {
+    border: 2px solid var(--accent-color);
+    position: relative;
+  }
+  
+  .item-corpo {
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+    justify-content: space-between;
+    gap: 12px;
+  }
+  
+  .item-topo {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+  }
+  
+  .item-topo h3 {
+    font-family: var(--heading-font);
+    font-size: 1.25rem;
+    color: var(--primary-color);
+  }
+  
+  .item-topo .preco {
+    font-weight: 700;
+    color: var(--accent-color);
+    font-size: 1.2rem;
+  }
+  
+  .item-tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+  }
+  
+  .item-tags span {
+    background-color: var(--light-color);
+    color: var(--primary-color);
+    font-size: 0.75rem;
+    font-weight: 600;
+    padding: 4px 10px;
+    border-radius: 20px;
+    text-transform: uppercase;
+  }
+  
+  .item-descricao {
+    font-size: 0.9rem;
+    color: var(--text-muted-color);
+    line-height: 1.4;
+  }
+  
+  /* ==========================================================================
+     7. TAREFA 6 — COMBOS (MOBILE FIRST)
+     ========================================================================== */
+  .combos {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    padding: 20px 0;
+  }
+  
+  .combo {
+    display: flex;
+    flex-direction: column;
+    background-color: var(--card-bg-color);
+    border: 1px solid var(--border-color);
+    border-radius: var(--border-radius);
+    overflow: hidden;
+    color: var(--text-color);
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05);
+    transition: transform 0.3s ease;
+  }
+  
+  .combo:hover {
+    transform: translateY(-4px);
+  }
+  
+  .combo-img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+  }
+  
+  .combo-corpo {
+    display: flex;
+    flex-direction: column;
+    padding: 20px;
+    gap: 10px;
+  }
+  
+  .combo-corpo h3 {
+    font-family: var(--heading-font);
+    font-size: 1.3rem;
+    color: var(--primary-color);
+  }
+  
+  .combo-corpo p {
+    font-size: 0.9rem;
+    color: var(--text-muted-color);
+  }
+  
+  /* ==========================================================================
+     8. TAREFA 7 — SOBRE (MOBILE FIRST)
+     ========================================================================== */
+  .sobre {
+    padding: 40px 0;
+  }
+  
+  .sobre-conteudo {
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+  }
+  
+  .sobre-texto,
+  .sobre-img-container {
+    flex: 1;
+  }
+  
+  .sobre-texto p {
+    margin-bottom: 15px;
+    color: var(--text-muted-color);
+    line-height: 1.6;
+  }
+  
+  .sobre-img-container img {
+    width: 100%;
+    height: auto;
+    max-height: 350px;
+    object-fit: cover;
+    border-radius: var(--border-radius);
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.05);
+  }
+  
+  /* ==========================================================================
+     9. TAREFA 8 — CONTATO (MOBILE FIRST)
+     ========================================================================== */
+  .contato {
+    padding: 40px 0;
+  }
+  
+  .contato-infos {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+  }
+  
+  .contato-item {
+    background-color: var(--card-bg-color);
+    border-left: 4px solid var(--accent-color); /* Borda laranja cheddar */
+    padding: 20px;
+    border-radius: 0 var(--border-radius) var(--border-radius) 0;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.02);
+  }
+  
+  .contato-item h3 {
+    font-family: var(--heading-font);
+    font-size: 1.1rem;
+    color: var(--primary-color);
+    margin-bottom: 5px;
+  }
+  
+  .contato-item p {
+    font-size: 0.95rem;
+    color: var(--text-muted-color);
+  }
+  
+  /* ==========================================================================
+     10. TAREFA 9 — FOOTER (MOBILE FIRST)
+     ========================================================================== */
+  footer {
+    background-color: var(--primary-color);
+    color: var(--light-color);
+    padding: 30px 0;
+    margin-top: 40px;
+  }
+  
+  footer .container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 15px;
+    text-align: center;
+  }
+  
+  footer p {
+    font-size: 0.9rem;
+    opacity: 0.8;
+  }
+  
+  /* ==========================================================================
+     11. TAREFA 10 — BOTÃO VOLTAR AO TOPO
+     ========================================================================== */
+  .voltar-topo {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    width: 45px;
+    height: 45px;
+    background-color: var(--accent-color);
+    color: var(--primary-color); /* Texto escuro garante contraste */
+    font-weight: bold;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-decoration: none;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+    z-index: 1000;
+    transition: background-color 0.3s ease, transform 0.3s ease;
+  }
+  
+  .voltar-topo:hover {
+    background-color: var(--light-color);
+    transform: scale(1.1);
+  }
+  
+  /* ==========================================================================
+     12. MEDIA QUERIES UNIFICADOS (TUDO ORGANIZADO EM UM SÓ LUGAR)
+     ========================================================================== */
+  
+  /* TABLET (Mínimo de 768px) */
+  @media (min-width: 768px) {
+    body {
+      padding-top: 90px; 
+    }
+  
+    .secao-escura {
+      padding: 60px 0;
+    }
+  
+    /* Header em linha */
+    header .container {
+      flex-direction: row;
+      justify-content: space-between;
+      gap: 0;
+      padding-top: 20px;
+      padding-bottom: 20px;
+    }
+  
+    /* Hero */
+    .hero {
+      padding: 80px 0;
+    }
+  
+    .hero h1 {
+      font-size: 3.5rem;
+      margin-bottom: 20px;
+    }
+  
+    .hero-botoes {
+      flex-direction: row;
+      justify-content: center;
+      gap: 16px;
+      max-width: none;
+    }
+  
+    /* Cardápio: Duas colunas */
+    .itens {
+      flex-direction: row;
+      flex-wrap: wrap;
+    }
+  
+    .item {
+      flex: 1 1 calc(50% - 8px); 
+    }
+  
+    .item.destaque {
+      flex: 1 1 100%;
+    }
+  
+    /* Combos: Três colunas */
+    .combos {
+      flex-direction: row;
+      flex-wrap: wrap;
+    }
+  
+    .combo {
+      flex: 1 1 calc(33% - 12px);
+    }
+  
+    /* Sobre: Lado a lado */
+    .sobre {
+      padding: 60px 0;
+    }
+  
+    .sobre-conteudo {
+      flex-direction: row;
+      align-items: center;
+      gap: 40px;
+    }
+  
+    /* Contato: Lado a lado com flex: 1 */
+    .contato {
+      padding: 60px 0;
+    }
+  
+    .contato-infos {
+      flex-direction: row;
+      gap: 20px;
+    }
+  
+    .contato-item {
+      flex: 1;
+    }
+  
+    /* Footer: Lado a lado */
+    footer .container {
+      flex-direction: row;
+      justify-content: space-between;
+      text-align: left;
+      gap: 0;
+    }
+  }
+  
+  /* DESKTOP (Mínimo de 1024px) */
+  @media (min-width: 1024px) {
+    /* Cardápio: Três colunas */
+    .item {
+      flex: 1 1 calc(33% - 12px);
+    }
+  }

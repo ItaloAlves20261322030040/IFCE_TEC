@@ -1,0 +1,21 @@
+USE LOJA_FILMES_NORMALIZACAO_ATV02;
+
+INSERT INTO PLANO (Codigo_Plano, Nome_Plano, Preco_Plano) VALUES ('Plano - 1', 'Básico', 19.90); 
+INSERT INTO PLANO (Codigo_Plano, Nome_Plano, Preco_Plano) VALUES ('Plano - 2', 'Premium', 39.90);
+SELECT * FROM PLANO;
+
+INSERT INTO USUARIO (Nome_Usuario, Email_Usuario, Codigo_Plano) VALUES ('Marina Alves', 'marina@email.com', 'Plano - 1');
+INSERT INTO USUARIO (Nome_Usuario, Email_Usuario, Codigo_Plano) VALUES ('Bruno Costa', 'bruno@email.com', 'Plano - 2');
+INSERT INTO USUARIO (Nome_Usuario, Email_Usuario, Codigo_Plano) VALUES ('Carla Dias', 'carla@email.com', 'Plano - 1');
+SELECT * FROM USUARIO;
+
+INSERT INTO FILME (Codigo_Filme, Titulo_Filme) VALUES ('F01', 'Fuga das Estrelas');
+INSERT INTO FILME (Codigo_Filme, Titulo_Filme) VALUES('F02', 'Risadas da Cidade');
+INSERT INTO FILME (Codigo_Filme, Titulo_Filme) VALUES('F03', 'Noites de Terror');
+SELECT * FROM FILME;
+
+INSERT INTO GENERO (Nome_Genero) VALUES ('Ficção Científica');
+INSERT INTO GENERO (Nome_Genero) VALUES ('Aventura');
+INSERT INTO GENERO (Nome_Genero) VALUES ('Comédia');
+INSERT INTO GENERO (Nome_Genero) VALUES ('Terror');
+SELECT * FROM GENERO;

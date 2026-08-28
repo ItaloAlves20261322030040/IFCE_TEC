@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Burger House</title>
+  <link rel="stylesheet" href="style.css"/>
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;700&family=Playfair+Display:wght@400;700&display=swap" rel="stylesheet"/>
+</head>
+<body>
+
+  <!-- HEADER -->
+  <header>
+    <div class="container">
+      <span class="logo">Burger House</span>
+      <nav>
+        <a href="#cardapio">Cardápio</a>
+        <a href="#combos">Combos</a>
+        <a href="#sobre">Sobre</a>
+        <a href="#contato">Contato</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="container">
+      <h1>Os melhores burgers da cidade</h1>
+      <p>Ingredientes frescos, pão artesanal e muito sabor em cada mordida.</p>
+      <div class="hero-botoes">
+        <a href="#cardapio" class="botao">Ver cardápio</a>
+        <a href="#contato" class="botao-outline">Fale conosco</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- CARDÁPIO -->
+  <section class="secao" id="cardapio">
+    <div class="container">
+      <h2>Nosso Cardápio</h2>
+
+      <div class="itens">
+
+        <div class="item destaque">
+          <!-- Coloque aqui uma imagem de burger.
+               Salve na pasta images/ com o nome burger-destaque.jpg -->
+          <img src="images/burger-destaque.jpg" alt="Burger Especial" class="item-img"/>
+          <div class="item-corpo">
+            <div class="item-topo">
+              <h3>Burger Especial</h3>
+              <span class="preco">R$ 32,90</span>
+            </div>
+            <p>Dois blends de picanha, queijo cheddar duplo, bacon crocante, alface e tomate.</p>
+            <div class="item-tags">
+              <span class="tag">Destaque</span>
+              <span class="tag">Mais pedido</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="item">
+          <!-- Coloque aqui uma imagem de burger.
+               Salve na pasta images/ com o nome burger-classico.jpg -->
+          <img src="images/burger-classico.jpg" alt="Burger Clássico" class="item-img"/>
+          <div class="item-corpo">
+            <div class="item-topo">
+              <h3>Burger Clássico</h3>
+              <span class="preco">R$ 24,90</span>
+            </div>
+            <p>Blend de fraldinha, queijo prato, alface, tomate e maionese especial.</p>
+            <div class="item-tags">
+              <span class="tag">Clássico</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="item">
+          <!-- Coloque aqui uma imagem de burger.
+               Salve na pasta images/ com o nome burger-vegano.jpg -->
+          <img src="images/burger-vegano.jpg" alt="Burger Vegano" class="item-img"/>
+          <div class="item-corpo">
+            <div class="item-topo">
+              <h3>Burger Vegano</h3>
+              <span class="preco">R$ 28,90</span>
+            </div>
+            <p>Blend de grão de bico e ervas, queijo vegano, rúcula e molho de tahine.</p>
+            <div class="item-tags">
+              <span class="tag">Vegano</span>
+              <span class="tag">Saudável</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="item">
+          <!-- Coloque aqui uma imagem de burger.
+               Salve na pasta images/ com o nome burger-frango.jpg -->
+          <img src="images/burger-frango.jpg" alt="Burger Frango" class="item-img"/>
+          <div class="item-corpo">
+            <div class="item-topo">
+              <h3>Burger Frango</h3>
+              <span class="preco">R$ 22,90</span>
+            </div>
+            <p>Frango grelhado, queijo mussarela, tomate seco e pesto de manjericão.</p>
+            <div class="item-tags">
+              <span class="tag">Frango</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- COMBOS -->
+  <section class="secao secao-escura" id="combos">
+    <div class="container">
+      <h2>Combos</h2>
+      <div class="combos">
+
+        <div class="combo">
+          <!-- Coloque aqui uma imagem do combo.
+               Salve na pasta images/ com o nome combo-solo.jpg -->
+          <img src="images/combo-solo.jpg" alt="Combo Solo" class="combo-img"/>
+          <div class="combo-corpo">
+            <h3>Combo Solo</h3>
+            <p>1 burger + fritas + refrigerante</p>
+            <span class="combo-preco">R$ 39,90</span>
+          </div>
+        </div>
+
+        <div class="combo">
+          <!-- Coloque aqui uma imagem do combo.
+               Salve na pasta images/ com o nome combo-duplo.jpg -->
+          <img src="images/combo-duplo.jpg" alt="Combo Duplo" class="combo-img"/>
+          <div class="combo-corpo">
+            <h3>Combo Duplo</h3>
+            <p>2 burgers + fritas grande + 2 refrigerantes</p>
+            <span class="combo-preco">R$ 69,90</span>
+          </div>
+        </div>
+
+        <div class="combo">
+          <!-- Coloque aqui uma imagem do combo.
+               Salve na pasta images/ com o nome combo-familia.jpg -->
+          <img src="images/combo-familia.jpg" alt="Combo Família" class="combo-img"/>
+          <div class="combo-corpo">
+            <h3>Combo Família</h3>
+            <p>4 burgers + 2 fritas grandes + 4 refrigerantes</p>
+            <span class="combo-preco">R$ 129,90</span>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- SOBRE -->
+  <section class="secao" id="sobre">
+    <div class="container">
+      <div class="sobre">
+        <div class="sobre-texto">
+          <h2>Nossa história</h2>
+          <p>Fundada em 2018, a Burger House nasceu da paixão por hambúrgueres artesanais de qualidade. Começamos pequenos, com um food truck, e hoje somos referência na cidade.</p>
+          <p>Cada ingrediente é selecionado com cuidado, cada blend é desenvolvido por nosso chef, e cada cliente é tratado como em casa.</p>
+        </div>
+        <div class="sobre-imagem">
+          <!-- Coloque aqui uma imagem da loja ou equipe.
+               Salve na pasta images/ com o nome sobre.jpg -->
+          <img src="images/sobre.jpg" alt="Nossa história"/>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTATO -->
+  <section class="secao secao-clara" id="contato">
+    <div class="container">
+      <h2>Fale conosco</h2>
+      <div class="contato-infos">
+        <div class="contato-item">
+          <h3>Endereço</h3>
+          <p>Rua dos Sabores, 42, Centro</p>
+        </div>
+        <div class="contato-item">
+          <h3>Horário</h3>
+          <p>Ter a Dom: 18h às 23h</p>
+        </div>
+        <div class="contato-item">
+          <h3>Telefone</h3>
+          <p>(85) 99999-9999</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="container">
+      <p>© 2026 Burger House. Todos os direitos reservados.</p>
+      <nav class="footer-nav">
+        <a href="#">Política</a>
+        <a href="#">Termos</a>
+      </nav>
+    </div>
+  </footer>
+
+  <!-- BOTÃO VOLTAR AO TOPO -->
+  <a href="#" class="voltar-topo">↑</a>
+
+</body>
+</html>
